@@ -17,18 +17,3 @@
         </li>
     </ul>
 </div>
-
-<script>
-    $(document).ready(function() {
-        let currentUrl = window.location.pathname; // ambil path url sekarang
-
-        $(".nav-item .nav-link").each(function() {
-            let linkUrl = $(this).attr("href");
-
-            // kalau sama dengan url sekarang, tambahkan class active
-            if (currentUrl === linkUrl) {
-                $(this).addClass("active");
-            }
-        });
-    });
-</script>
